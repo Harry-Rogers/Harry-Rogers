@@ -18,7 +18,7 @@
 
 | Title | Venue | Notes |
 |-------|-------|-------|
-| [An examiner-conditioned AI second marker for VR OSCEs](https://www.shaipe.co.uk/publication-raven-vr-osces.html) | npj Digital Medicine (2026) | |
+| [An examiner-conditioned AI second marker for VR OSCEs](https://www.nature.com/articles/s41746-026-03336-4) | npj Digital Medicine (2026) | |
 | [Quality Action Assurance: Multimodal Verification of Examiner Claims in VR OSCEs](https://arxiv.org/abs/2607.19063) | arXiv Preprint (2026) | |
 | [Human-AI Collaboration in Healthcare: A Scoping Review](https://doi.org/10.1038/s41746-026-02918-6) | npj Digital Medicine (2026) | |
 | [Learning to Defer: A Survey](https://doi.org/10.5281/zenodo.17843044) | Preprint (2025) | |
